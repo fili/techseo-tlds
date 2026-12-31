@@ -1,0 +1,44 @@
+name: Correction or missing name
+description: Report a TLD or SLD that is missing, wrong or gone
+title: "[name]: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The TLD or SLD, one per issue unless one page covers them all.
+      placeholder: co.uk
+    validations:
+      required: true
+  - type: dropdown
+    id: change
+    attributes:
+      label: Change
+      options:
+        - The name is missing
+        - The name is not an SLD
+        - The name no longer exists
+        - The status, type or country is wrong
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official link
+      description: A page of the registry, or an official document such as a law or policy.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: The sentence on that page about the name, or a working domain below it.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Use
+      options:
+        - label: The information in this issue is free to use in the list, under its license (CC BY 4.0).
+          required: true
