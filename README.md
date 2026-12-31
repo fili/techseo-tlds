@@ -96,7 +96,7 @@ The Public Suffix List is a separate project with another purpose. The [Public S
 
 ## Corrections
 
-An issue with a link to a registry page or an official document is the fastest way to a correction. Corrections and missing names go through issues only. Pull requests are turned off.
+An issue with a link to a registry page or an official document is the fastest way to a correction. Corrections and missing names go through issues only.
 
 ## License
 
