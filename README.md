@@ -96,7 +96,7 @@ The Public Suffix List is a separate project with another purpose. The [Public S
 
 ## Corrections
 
-An issue with a link to a registry page or an official document is the fastest way to a correction. Corrections and missing names go through issues only.
+Corrections and missing names are welcome as an [issue](https://github.com/fili/techseo-tlds/issues/new/choose). A link to a registry page or an official document is the fastest way to a correction.
 
 ## License
 
