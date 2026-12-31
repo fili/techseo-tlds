@@ -106,4 +106,4 @@ The list is available under [Creative Commons Attribution 4.0](LICENSE) (CC BY 4
 
 A changed version also needs a note about the changes.
 
-Despite best efforts, data may be incomplete and errors may occur. The list comes without any warranty, and use is at your own risk. See also the full [disclaimer](https://fili.com/d).
+Despite best efforts, data may be incomplete and errors may occur. The list comes without any warranty, and use is at your own risk.
