@@ -4,7 +4,7 @@
 
 This repository is an opinionated, best-effort list of top-level domains (TLDs) and the second-level domains (SLDs) below them, based on different signals from the registries. An SLD is a name set aside by a registry for registrations below the name, such as `co.uk` or `com.au`. The list makes it possible to split a hostname into the subdomain(s), the domain label and the ending.
 
-Registries change their rules without notice, and some publish very little. Where the signals disagree, the list takes a position, so gaps and errors are possible. The list is reviewed regularly, and corrections are welcome.
+Registries change their rules at any time, and some publish more than others. Where the signals disagree, the list takes a position. The list is reviewed regularly, and corrections are welcome.
 
 ## Files
 
@@ -88,10 +88,10 @@ def registered_domain(hostname: str) -> str | None:
 
 The Public Suffix List is a separate project with another purpose. The [Public Suffix List](https://publicsuffix.org/) tells browsers where cookies and sites are separated. This list answers another question: which names has a registry set aside as an SLD? The two lists overlap, and differ in these points:
 
-- **Hosting platforms are left out.** Names such as `github.io` and `blogspot.com` are ordinary domains of a company with customers below them.
-- **Domains sold by private companies are left out.** `it.com` is an ordinary `.com` domain, even though names below `it.com` are for sale.
+- **The list covers registry names only.** Names such as `github.io` and `blogspot.com` are ordinary domains of a company with customers below them.
+- **Names below a private domain belong to that domain.** `it.com` is an ordinary `.com` domain, even though names below `it.com` are for sale.
 - **Closed SLDs stay in.** A name reserved for a government or no longer open for registration is still an SLD.
-- **Every name is written out.** The list has no wildcards and no exception rules.
+- **Every name is written out.** Every rule is a plain name, ready to match.
 - **For `.us`, only names in use are included, with a few exceptions such as `fed.us`.** The state, city and school structure allows many more names than the ones in use.
 
 ## Corrections
@@ -104,4 +104,4 @@ The list is available under [Creative Commons Attribution 4.0](LICENSE) (CC BY 4
 
 > [TechSEO TLD List](https://techseo.com/tlds), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-A changed version also needs a note about the changes. The list comes without any warranty.
+A changed version also needs a note about the changes. Gaps and errors are possible, and the list comes without any warranty.
