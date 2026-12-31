@@ -104,4 +104,6 @@ The list is available under [Creative Commons Attribution 4.0](LICENSE) (CC BY 4
 
 > [TechSEO TLD List](https://techseo.com/tlds), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-A changed version also needs a note about the changes. Gaps and errors are possible, and the list comes without any warranty.
+A changed version also needs a note about the changes.
+
+Despite best efforts, data may be incomplete and errors may occur. The list comes without any warranty, and use is at your own risk. See also the full [disclaimer](https://fili.com/d).
